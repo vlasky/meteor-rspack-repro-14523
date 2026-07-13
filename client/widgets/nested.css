@@ -1,0 +1,6 @@
+/* Issue 3 companion: nested stylesheets are dropped the same way nested
+   templates are. If this rule applies, #nested-widget renders green. */
+#nested-widget {
+  color: green;
+  font-weight: bold;
+}
